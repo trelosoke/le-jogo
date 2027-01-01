@@ -8,9 +8,9 @@
         "build": "tsc -b && vite build",
         "lint": "oxlint",
         "preview": "vite preview",
-        "db:create": "node-pg-migrate create --migration-file-language=sql",
-        "db:up": "node-pg-migrate up",
-        "db:down": "node-pg-migrate down 1"
+        "db:create": "node-pg-migrate create --config-file node-pg-migrate.config.ts",
+        "db:up": "node-pg-migrate up --config-file node-pg-migrate.config.ts",
+        "db:down": "node-pg-migrate down 1 --config-file node-pg-migrate.config.ts"
     },
     "dependencies": {
         "@tailwindcss/vite": "^4.3.5",
